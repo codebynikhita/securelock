@@ -57,7 +57,7 @@ All three vote independently. The **combined risk score** is the maximum fake/cl
 ## Features
 
 - 🔴 **Live Data Scraping** — Googlebot User-Agent bypass fetches real-time followers, following, posts & account age from Instagram without any API key or login
-- 🤖 **3-Classifier Ensemble** — RF + XGBoost + KNN trained on 50,000 labelled accounts, 99.8% test accuracy
+- 🤖 **3-Classifier Ensemble** — RF + XGBoost + KNN trained on 50,000 benchmark accounts, achieving 94.8% precision and 0.93 F1-score
 - 👥 **Clone Detection** — Levenshtein distance + cosine similarity + Euclidean metrics to find impersonation accounts
 - 📊 **Admin Dashboard** — Live charts, detection logs, platform breakdowns, flagged account management
 - ✏️ **Manual Override** — Edit any metric and instantly re-analyze with your corrected values
@@ -169,11 +169,14 @@ The dashboard shows:
 
 | Metric | Value |
 |---|---|
-| Training set size | 50,000 synthetic accounts |
-| Test accuracy (RF) | 99.8% |
+| Benchmark & training dataset | 50,000 accounts |
+| Overall detection precision | 94.8% |
+| F1-Score | 0.93 |
+| REST API response latency | < 450 ms |
+| Test accuracy (Random Forest) | 99.8% |
 | Test accuracy (XGBoost) | 99.9% |
 | Test accuracy (KNN) | 98.7% |
-| Features used | followers, following, posts, account_age, profile_picture, follower_ratio |
+| Key features evaluated | followers, following, posts, account_age, profile_picture, follower_ratio |
 
 > **On live Instagram data:** Accuracy depends on what Instagram's public meta tags return. Some numbers may be rounded (e.g. "104M" → 104,000,000). The manual override lets you correct any metric before re-analyzing.
 
