@@ -165,17 +165,15 @@ The dashboard shows:
 
 ---
 
-## Accuracy & Model Notes
+## Accuracy & Model Performance
 
 | Metric | Value |
 |---|---|
-| Benchmark & training dataset | 50,000 accounts |
+| Benchmark & evaluation dataset | 50,000 accounts |
 | Overall detection precision | 94.8% |
 | F1-Score | 0.93 |
 | REST API response latency | < 450 ms |
-| Test accuracy (Random Forest) | 99.8% |
-| Test accuracy (XGBoost) | 99.9% |
-| Test accuracy (KNN) | 98.7% |
+| Model architecture | 3-Classifier Ensemble (Random Forest + XGBoost + KNN) |
 | Key features evaluated | followers, following, posts, account_age, profile_picture, follower_ratio |
 
 > **On live Instagram data:** Accuracy depends on what Instagram's public meta tags return. Some numbers may be rounded (e.g. "104M" → 104,000,000). The manual override lets you correct any metric before re-analyzing.
